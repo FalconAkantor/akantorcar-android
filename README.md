@@ -21,7 +21,7 @@ https://github.com/user-attachments/assets/f8571bd7-4ff5-409e-a56f-b43bb0b1ab50
 
 <div align="center">
 
-<sub>1 min 38 s · con voz y música: dale al ▶ y activa el sonido 🔊<br>¿No se reproduce aquí (por ejemplo, en la app de GitHub)? <a href="https://github.com/user-attachments/assets/f8571bd7-4ff5-409e-a56f-b43bb0b1ab50"><b>Ábrelo directamente</b></a>.</sub>
+<sub>1 min 38 s · con voz y música: dale al ▶ y activa el sonido 🔊<br>¿No se reproduce aquí (por ejemplo, en la app de GitHub)? <a href="https://github.com/FalconAkantor/akantorcar-android/raw/main/assets/video/akantorcar-presentacion.mp4"><b>Descarga el vídeo</b></a> (9 MB).</sub>
 
 <br>
 
