@@ -74,6 +74,7 @@ La idea central: **ver cómo está la carretera antes de llegar**. Al acercarte 
 - [Qué hace](#qué-hace)
 - [Diario de carretera](#diario-de-carretera)
 - [Android Auto](#android-auto)
+- [Modo música: sin root y sin Google Play](#-modo-música-en-cualquier-coche-sin-root-y-sin-google-play)
 - [Estado actual](#estado-actual)
 - [Compatibilidad](#compatibilidad)
 - [Privacidad](#privacidad)
@@ -237,7 +238,36 @@ Más detalle en **[docs/android-auto.md](docs/android-auto.md)**.
 > [!IMPORTANT]
 > AkantorCar **no está publicada** en Google Play ni revisada por Google para Android Auto. Todo lo de Android Auto está probado en el **simulador oficial de Google (Desktop Head Unit)** con un móvil Android 12, pero **todavía no en un coche de verdad**.
 >
-> **El gran límite:** Android Auto **esconde en el coche las apps de navegación que no vienen de Google Play**, aunque en el móvil funcionen perfectas. Ni el ajuste de «fuentes desconocidas» ni los trucos habituales lo arreglan en móviles con Android 17. La solución es pasar por Google Play, aunque sea en privado. Todo explicado en [qué hace falta para que salga en el coche](docs/android-auto.md#qué-hace-falta-para-que-salga-en-el-coche).
+> **El gran límite:** Android Auto **esconde en el coche las apps de navegación que no vienen de Google Play**, aunque en el móvil funcionen perfectas. Ni el ajuste de «fuentes desconocidas» ni los trucos habituales lo arreglan en móviles con Android 17. Para eso existe el **[modo música](#-modo-música-en-cualquier-coche-sin-root-y-sin-google-play)**: ese ajuste sí vale para las apps de audio. Todo explicado en [qué hace falta para que salga en el coche](docs/android-auto.md#qué-hace-falta-para-que-salga-en-el-coche).
+
+---
+
+## 🎵 Modo música: en cualquier coche, sin root y sin Google Play
+
+Android Auto esconde las apps de **navegación** que no vienen de Google Play. Las de **música y audio**, no: basta con activar «Fuentes desconocidas» en los ajustes de desarrollador de Android Auto. Por eso AkantorCar trae una segunda forma de verse en el coche: **como si fuera un reproductor de música**.
+
+Funciona en móviles normales, **sin root y sin trucos**, y conduces con Waze o Google Maps mientras AkantorCar te avisa por encima.
+
+<details>
+<summary><b>Qué hace el modo música</b></summary>
+
+- **La «carátula» es la carretera:** donde iría la portada del disco sale la foto en directo de la próxima cámara de la DGT, con el kilómetro y la distancia.
+- **Si navegas con AkantorCar,** el título es el próximo giro («200 m · Gira a la izquierda») con la cámara debajo.
+- **Radares con su señal:** la señal de velocidad en grande y la cuenta atrás mientras lo tienes delante. En cuanto lo pasas, vuelven las cámaras.
+- **Radares móviles y tramos:** te avisan al entrar en la zona y dejan paso a las cámaras.
+- **Avisos de la ruta:** carriles cortados, atascos, obras y accidentes, con la foto de la cámara más cercana.
+- **Pestañas como listas de reproducción:**
+  - **Cámaras:** las de tu camino, con foto.
+  - **Tráfico:** las incidencias cerca de ti.
+  - **Gasolina:** la que más compensa primero, con el ahorro y el contexto del precio.
+  - **Más:** Mi coche, Hoy, Este mes y los helicópteros.
+- **⏪ Vídeo de la última hora** de una cámara, hecho con las fotos que guardó el móvil.
+- **Pausa en el volante = 15 minutos de silencio.**
+- **Avisos sin ruta:** radares anunciados por la DGT, sol de frente, campañas de vigilancia de la semana y previsión de atascos según tus costumbres.
+
+</details>
+
+Probado en el simulador oficial de Google con dos móviles sin root.
 
 ---
 
@@ -248,6 +278,7 @@ Más detalle en **[docs/android-auto.md](docs/android-auto.md)**.
 | App del móvil | ✅ Hecha y en uso de pruebas diario |
 | Navegación en Android Auto | 🧪 Probada en el simulador; falta probarla en un coche real |
 | Diseño «cámaras DGT» en el coche | 🧪 Probado en el simulador |
+| Modo música (sin root, sin Google Play) | 🧪 Probado en el simulador con dos móviles |
 | Detectores con cámara y micrófono | 🧪 Experimentales |
 | Publicación en Google Play | 🧭 Planeada (prueba interna), sin fecha |
 | Código fuente público | ❓ Sin decidir |
