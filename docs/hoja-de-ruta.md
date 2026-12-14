@@ -29,6 +29,12 @@ No hay fechas: es un proyecto personal y avanza según el tiempo libre.
 
 ## Ya hecho (lo más reciente)
 
+- [x] **Modo música:** AkantorCar en el coche como reproductor, sin root y sin Google Play.
+- [x] Foto de la próxima cámara como carátula y el próximo giro como título.
+- [x] Radares fijos y móviles con su señal, que se quitan al pasarlos.
+- [x] Pestañas Cámaras, Tráfico, Gasolina y Más (Mi coche, Hoy, Este mes).
+- [x] Vídeo de la última hora de una cámara.
+- [x] Diario de carretera: publica también los viajes del día que se quedaron fuera, con calles, carreteras e incidencias.
 - [x] Diseño «cámaras DGT» en Android Auto, con su interruptor.
 - [x] Navegación propia en Android Auto: mapa, giros, rutas alternativas y cuadro de instrumentos.
 - [x] Radares, límite de velocidad y avisos sobre el mapa del coche.

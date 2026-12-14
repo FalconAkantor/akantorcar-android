@@ -88,7 +88,16 @@ Este es el mayor obstáculo del proyecto, y no es de la app: es cómo Android Au
 | Instalar desde el ordenador indicando Google Play como instalador | ❌ Android 17 detecta igualmente que la instalación salió del ordenador |
 | *UnknownAuto* con *Shizuku*, apps que "desbloquean" Android Auto | ❌ En móviles **realme, OPPO y OnePlus** el sistema les quita el permiso que necesitan. En un Pixel o un Samsung probablemente sí funcionaría |
 
-### La solución: Google Play, aunque sea en privado
+### La otra forma: el modo música
+
+El ajuste «Fuentes desconocidas» de Android Auto **sí vale para apps de música y audio**. Por eso AkantorCar puede salir en el coche **como reproductor**: sin root, sin Google Play y sin apps que «desbloquean» Android Auto. Conduces con Waze o Google Maps y AkantorCar avisa por encima, con la foto de la próxima cámara como carátula. Todo lo que hace está en el [README](../README.md#-modo-música-en-cualquier-coche-sin-root-y-sin-google-play).
+
+Para activarlo:
+1. En Android Auto, toca muchas veces la versión hasta que se activen los **ajustes de desarrollador**.
+2. En esos ajustes, activa **«Fuentes desconocidas»**.
+3. Abre AkantorCar en el coche desde las apps de audio.
+
+### Para la navegación con mapa: Google Play, aunque sea en privado
 
 La forma fiable es instalarla **desde Google Play**. No hace falta que sea pública: basta la **prueba interna**, una lista privada de hasta 100 probadores que la descargan de Play como cualquier otra app.
 
