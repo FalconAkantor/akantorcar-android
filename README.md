@@ -13,17 +13,23 @@
 
 **[🎬 Vídeo](#-vídeo-de-presentación)** &nbsp;·&nbsp; **[🧠 IA en las cámaras](#-la-ia-mira-las-cámaras-por-ti)** &nbsp;·&nbsp; **[📱 Cómo se ve](#cómo-se-ve)** &nbsp;·&nbsp; **[🚗 Android Auto](#android-auto)** &nbsp;·&nbsp; **[📚 Documentación](#documentación-completa)**
 
+</div>
+
+## 🎬 Vídeo de presentación
+
+https://github.com/user-attachments/assets/f8571bd7-4ff5-409e-a56f-b43bb0b1ab50
+
+<div align="center">
+
+<sub>1 min 38 s · con voz y música: dale al ▶ y activa el sonido 🔊<br>¿No se reproduce aquí (por ejemplo, en la app de GitHub)? <a href="https://github.com/user-attachments/assets/f8571bd7-4ff5-409e-a56f-b43bb0b1ab50"><b>Ábrelo directamente</b></a>.</sub>
+
+<br>
+
 <img src="assets/screenshots/coche/navegacion-panel-camara-dgt.png" alt="AkantorCar navegando en Android Auto: mapa a la izquierda y, a la derecha, el próximo giro, un aviso de radar, la foto de la próxima cámara de la DGT, la llegada y el botón de parar" width="860">
 
 <sub>Captura real de la app en el simulador oficial de Android Auto (Desktop Head Unit), con una ruta simulada por Madrid (A-6, de Moncloa hacia Majadahonda).<br>La foto es la imagen pública de una cámara de tráfico, tal como la publica su organismo.</sub>
 
 </div>
-
-## 🎬 Vídeo de presentación
-
-<sub>1 min 36 s · con voz y música · actívale el sonido 🔊</sub>
-
-https://github.com/user-attachments/assets/5a06e326-3f24-467d-ac36-8a5dae688bbe
 
 <div align="center">
 
