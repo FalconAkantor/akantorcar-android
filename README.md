@@ -267,6 +267,14 @@ Funciona en móviles normales, **sin root y sin trucos**, y conduces con Waze o 
 
 </details>
 
+| La carátula es la próxima cámara, en directo | Navegando: el giro de título, la cámara debajo |
+|---|---|
+| <img src="assets/screenshots/musica/proxima-camara.png" width="400"> | <img src="assets/screenshots/musica/giro-con-camara.png" width="400"> |
+| **Radar fijo:** la señal y la distancia | **Radar en la M-30** |
+| <img src="assets/screenshots/musica/radar-fijo.png" width="400"> | <img src="assets/screenshots/musica/radar-m30.png" width="400"> |
+| **Zona de radar móvil** | **Aviso de la ruta: carril cortado** |
+| <img src="assets/screenshots/musica/radar-movil-zona.png" width="400"> | <img src="assets/screenshots/musica/aviso-carril-cortado.png" width="400"> |
+
 Probado en el simulador oficial de Google con dos móviles sin root.
 
 ---
