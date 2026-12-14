@@ -1,16 +1,35 @@
 <div align="center">
 
-# AkantorCar
+<img src="assets/portada.png" alt="AkantorCar — navegador para España, en el móvil y en Android Auto" width="100%">
 
-**Navegador para España, en el móvil y en Android Auto, que te enseña la carretera antes de llegar a ella.**
+### Te enseña la carretera antes de llegar a ella.
 
-Radares · cámaras de la DGT en directo · incidencias · gasolina más barata en tu ruta · navegación giro a giro
+<img src="https://img.shields.io/badge/Android-9%2B-161618?style=for-the-badge&logo=android&logoColor=3DDC84" alt="Android 9+">
+<img src="https://img.shields.io/badge/Android_Auto-integrado-161618?style=for-the-badge&logo=androidauto&logoColor=FF5744" alt="Android Auto">
+<img src="https://img.shields.io/badge/Kotlin-Jetpack_Compose-161618?style=for-the-badge&logo=kotlin&logoColor=A97BFF" alt="Kotlin">
+<img src="https://img.shields.io/badge/IA-en_el_propio_m%C3%B3vil-161618?style=for-the-badge&logo=tensorflow&logoColor=FF6F00" alt="IA en el propio móvil">
+<img src="https://img.shields.io/badge/Cobertura-Solo_Espa%C3%B1a-161618?style=for-the-badge" alt="Solo España">
+<img src="https://img.shields.io/badge/Estado-En_pruebas-FF5744?style=for-the-badge" alt="En pruebas">
 
-`Android 9+` · `Android Auto` · `Solo España` · `En desarrollo y en pruebas`
+**[🎬 Vídeo](#-vídeo-de-presentación)** &nbsp;·&nbsp; **[🧠 IA en las cámaras](#-la-ia-mira-las-cámaras-por-ti)** &nbsp;·&nbsp; **[📱 Cómo se ve](#cómo-se-ve)** &nbsp;·&nbsp; **[🚗 Android Auto](#android-auto)** &nbsp;·&nbsp; **[📚 Documentación](#documentación-completa)**
 
-<img src="assets/screenshots/coche/navegacion-panel-camara-dgt.png" alt="AkantorCar navegando en Android Auto: mapa a la izquierda y, a la derecha, el próximo giro, un aviso de radar, la foto de la próxima cámara de la DGT, la llegada y el botón de parar" width="820">
+<img src="assets/screenshots/coche/navegacion-panel-camara-dgt.png" alt="AkantorCar navegando en Android Auto: mapa a la izquierda y, a la derecha, el próximo giro, un aviso de radar, la foto de la próxima cámara de la DGT, la llegada y el botón de parar" width="860">
 
 <sub>Captura real de la app en el simulador oficial de Android Auto (Desktop Head Unit), con una ruta simulada por Madrid (A-6, de Moncloa hacia Majadahonda).<br>La foto es la imagen pública de una cámara de tráfico, tal como la publica su organismo.</sub>
+
+</div>
+
+## 🎬 Vídeo de presentación
+
+<sub>1 min 36 s · con voz y música · actívale el sonido 🔊</sub>
+
+https://github.com/user-attachments/assets/5a06e326-3f24-467d-ac36-8a5dae688bbe
+
+<div align="center">
+
+| 📡 | 🧠 | 🚓 | ⛽ | 🚗 | 📓 |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| **Cámaras DGT**<br><sub>foto en directo antes de llegar</sub> | **IA en el móvil**<br><sub>cuenta coches y detecta atascos</sub> | **Radares**<br><sub>solo los de tu sentido</sub> | **Gasolina**<br><sub>la que compensa, no la más barata</sub> | **Android Auto**<br><sub>todo, también en el coche</sub> | **Diario**<br><sub>cada viaje, en tu Discord o Telegram</sub> |
 
 </div>
 
@@ -39,8 +58,10 @@ La idea central: **ver cómo está la carretera antes de llegar**. Al acercarte 
 
 ## Índice
 
+- [Vídeo de presentación](#-vídeo-de-presentación)
 - [Qué es](#qué-es)
 - [Cómo se ve](#cómo-se-ve)
+- [La IA mira las cámaras por ti](#-la-ia-mira-las-cámaras-por-ti)
 - [Qué hace](#qué-hace)
 - [Diario de carretera](#diario-de-carretera)
 - [Android Auto](#android-auto)
@@ -90,6 +111,26 @@ Cada pieza de ese panel se explica en [docs/producto.md](docs/producto.md#el-pan
 
 ---
 
+## 🧠 La IA mira las cámaras por ti
+
+<div align="center">
+<img src="assets/video/ia-camaras-dgt.gif" alt="La IA de AkantorCar analiza una foto real de una cámara de la DGT en la A-6: recuadra cada coche, cuenta 10 vehículos y concluye tráfico moderado, se mueven" width="860">
+<br><sub>Fragmento del vídeo: la foto es real, de una cámara pública de la DGT en la A-6.</sub>
+</div>
+
+Una foto de una cámara de tráfico dice mucho, pero hay que mirarla. AkantorCar la mira por ti, **dentro de tu propio móvil**, sin enviar nada a ningún servidor:
+
+1. **Cuenta los vehículos.** Un modelo de visión artificial (EfficientDet-Lite2, con MediaPipe) busca coches, camiones, autobuses y motos en la foto. Además la revisa por trozos ampliados, porque en un atasco los coches del fondo salen diminutos.
+2. **Pone nombre al tráfico.** Con el número de vehículos da un nivel: vía libre, fluido, moderado, denso, muy denso o retención. Por ejemplo: *«≈ 12 vehículos · tráfico denso»*.
+3. **Sabe si están parados.** Compara con la foto anterior de la misma cámara (de hace entre 1 y 15 minutos). Si los coches siguen en el mismo sitio, avisa: *«parecen parados»*.
+4. **Aprende cómo suele estar cada cámara.** Guarda lo que ve por día de la semana y hora. Cuando lo ha visto al menos tres días distintos, te avisa antes de salir: *«Los martes a esta hora suele haber tráfico muy denso»*.
+5. **Te deja ver la evolución.** Guarda las fotos de la última hora de cada cámara, para ver si un atasco se está disipando.
+
+> [!TIP]
+> Es una ayuda, no un dato oficial. La app siempre lo dice claro: **«Lo calcula una máquina en tu móvil: mira tú la foto.»**
+
+---
+
 ## Qué hace
 
 Este es un resumen; la lista completa, con el estado de cada función, está en **[docs/funciones.md](docs/funciones.md)**.
@@ -110,6 +151,7 @@ Este es un resumen; la lista completa, con el estado de cada función, está en 
 
 **La carretera en directo**
 - Foto en directo de la próxima cámara de la DGT de tu ruta.
+- Visión artificial en el propio móvil: cuenta los coches de cada foto, dice si parecen parados y aprende cómo suele estar cada cámara. Ver [La IA mira las cámaras por ti](#-la-ia-mira-las-cámaras-por-ti).
 - Atascos, cortes y accidentes de la DGT. En Euskadi también los del Gobierno Vasco, porque la DGT no los publica.
 - Coches parados con baliza V16 y paneles luminosos de la DGT.
 - Avisos de AEMET y tiempo en la ruta.
