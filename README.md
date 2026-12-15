@@ -275,6 +275,24 @@ Funciona en móviles normales, **sin root y sin trucos**, y conduces con Waze o 
 | **Zona de radar móvil** | **Aviso de la ruta: carril cortado** |
 | <img src="assets/screenshots/musica/radar-movil-zona.png" width="400"> | <img src="assets/screenshots/musica/aviso-carril-cortado.png" width="400"> |
 
+**Las pestañas, como listas de reproducción:**
+
+| Cámaras: las de tu camino, con foto en directo | Tráfico: cortes y atascos de la DGT |
+|---|---|
+| <img src="assets/screenshots/musica/pestana-camaras.png" width="400"> | <img src="assets/screenshots/musica/pestana-trafico.png" width="400"> |
+| **Gasolina:** la que compensa, la más barata y la más cercana | **Más:** Hoy, Este mes y helicópteros |
+| <img src="assets/screenshots/musica/pestana-gasolina.png" width="400"> | <img src="assets/screenshots/musica/pestana-mas.png" width="400"> |
+
+**Y al tocar cada cosa:**
+
+| ⏪ Vídeo de la última hora de una cámara | Una gasolinera, con su precio y lo que ahorras |
+|---|---|
+| <img src="assets/screenshots/musica/video-ultima-hora.png" width="400"> | <img src="assets/screenshots/musica/gasolinera.png" width="400"> |
+| **Un aviso de la DGT** | **Mi coche:** dónde lo dejaste aparcado |
+| <img src="assets/screenshots/musica/aviso-trafico.png" width="400"> | <img src="assets/screenshots/musica/mi-coche.png" width="400"> |
+| **Radar móvil a la vista** | **La cola: las próximas cámaras** |
+| <img src="assets/screenshots/musica/radar-movil.png" width="400"> | <img src="assets/screenshots/musica/cola-camaras.png" width="400"> |
+
 Probado en el simulador oficial de Google con dos móviles sin root.
 
 ---
