@@ -15,8 +15,12 @@
 </head>
 <body>
 <main>
-  <video src="assets/video/akantorcar-presentacion.mp4" poster="assets/portada.png" controls playsinline preload="metadata"></video>
+  <video id="v" src="assets/video/akantorcar-presentacion.mp4" poster="assets/portada.png" controls playsinline preload="metadata"></video>
   <a href="https://github.com/FalconAkantor/akantorcar-android">← Volver al proyecto en GitHub</a>
 </main>
+<script>
+  // en el móvil, la versión vertical
+  if (matchMedia("(max-width: 900px)").matches) { v.src = "assets/video/akantorcar-presentacion-movil.mp4"; v.style.maxWidth = "480px"; }
+</script>
 </body>
 </html>

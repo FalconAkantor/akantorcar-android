@@ -21,10 +21,10 @@ https://github.com/user-attachments/assets/f8571bd7-4ff5-409e-a56f-b43bb0b1ab50
 
 <div align="center">
 
-<sub>1 min 38 s · con voz y música: dale al ▶ y activa el sonido 🔊</sub>
+<sub>1 min 52 s · con voz y música: dale al ▶ y activa el sonido 🔊</sub>
 
 <sub>¿Lo ves desde la app de GitHub y no aparece el vídeo? Toca aquí:</sub><br>
-<a href="https://falconakantor.github.io/akantorcar-android/video.html"><img src="https://img.shields.io/badge/%E2%96%B6%20Ver%20el%20v%C3%ADdeo-1%3A38%20%C2%B7%20con%20sonido-FF5744?style=for-the-badge" alt="Ver el vídeo de presentación"></a>
+<a href="https://falconakantor.github.io/akantorcar-android/video.html"><img src="https://img.shields.io/badge/%E2%96%B6%20Ver%20el%20v%C3%ADdeo-1%3A52%20%C2%B7%20con%20sonido-FF5744?style=for-the-badge" alt="Ver el vídeo de presentación"></a>
 
 <br>
 
@@ -204,6 +204,12 @@ Cada viaje queda apuntado como una página de álbum y, si quieres, se publica e
 |:-:|:-:|:-:|
 | <img src="assets/screenshots/diario/discord-hilo-del-dia.png" width="400"> | <img src="assets/screenshots/diario/discord-marcadores.png" width="200"> | <img src="assets/screenshots/diario/app-cronologia.png" width="200"> |
 
+**Así queda un viaje** (simulado por Madrid, de la calle de la Golondrina a plaza de Castilla). La app lo publica sola al terminar: el recorrido con las cámaras que pasaste, los datos, las carreteras, las incidencias que te cruzaste y las fotos de la DGT de ese momento.
+
+| Los datos y el mapa | Las fotos de las cámaras por las que pasaste | Los marcadores, al día |
+|:-:|:-:|:-:|
+| <img src="assets/screenshots/diario/discord-viaje-datos-mapa.png" width="330"> | <img src="assets/screenshots/diario/discord-viaje-fotos.png" width="300"> | <img src="assets/screenshots/diario/discord-contadores.png" width="200"> |
+
 Todo, con capturas, en **[docs/diario-de-carretera.md](docs/diario-de-carretera.md)**.
 
 ---
@@ -247,6 +253,8 @@ Más detalle en **[docs/android-auto.md](docs/android-auto.md)**.
 Android Auto esconde las apps de **navegación** que no vienen de Google Play. Las de **música y audio**, no: basta con activar «Fuentes desconocidas» en los ajustes de desarrollador de Android Auto. Por eso AkantorCar trae una segunda forma de verse en el coche: **como si fuera un reproductor de música**.
 
 Funciona en móviles normales, **sin root y sin trucos**, y conduces con Waze o Google Maps mientras AkantorCar te avisa por encima.
+
+<p align="center"><img src="assets/screenshots/musica/modo-musica-en-marcha.gif" width="640" alt="El modo música en marcha: cámaras, radares y avisos que se van turnando en la carátula"><br><i>Un viaje simulado por Madrid: la carátula va cambiando sola entre cámaras, radares y avisos.</i></p>
 
 <details>
 <summary><b>Qué hace el modo música</b></summary>
@@ -292,6 +300,10 @@ Funciona en móviles normales, **sin root y sin trucos**, y conduces con Waze o 
 | <img src="assets/screenshots/musica/aviso-trafico.png" width="400"> | <img src="assets/screenshots/musica/mi-coche.png" width="400"> |
 | **Radar móvil a la vista** | **La cola: las próximas cámaras** |
 | <img src="assets/screenshots/musica/radar-movil.png" width="400"> | <img src="assets/screenshots/musica/cola-camaras.png" width="400"> |
+| **⚠ «¿Cómo está el tráfico?»:** el corte más cercano, con su cámara | **Hoy:** viajes, kilómetros y tiempo al volante |
+| <img src="assets/screenshots/musica/como-esta-el-trafico.png" width="400"> | <img src="assets/screenshots/musica/hoy.png" width="400"> |
+| **Este mes:** kilómetros y cuándo toca repostar | **En la pantalla de inicio del coche,** sin abrir la app |
+| <img src="assets/screenshots/musica/este-mes.png" width="400"> | <img src="assets/screenshots/musica/inicio-tarjeta.png" width="400"> |
 
 Probado en el simulador oficial de Google con dos móviles sin root.
 
